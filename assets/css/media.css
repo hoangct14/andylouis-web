@@ -1,0 +1,798 @@
+/* Responsive */
+
+@media (max-width: 1024px) {
+.head-bottom {
+    display: none;
+}
+
+.slide-right {}
+
+.box-tieuchi {
+    margin: 0 30px 17px;
+}
+    .info-hotline {
+    display: none !important;
+}
+.banner-head {
+    top: 0;
+    left: 0;
+}
+.title-introduce span {
+    padding: 0;
+    font-size: 30px;
+}
+.slideshow {
+    margin: 0;
+}
+
+.menu {
+    display: none;
+}
+
+.w-fanpage {
+    overflow: hidden;
+}
+
+.head-top {
+    /* display: none; */
+}
+
+.item-logo {
+    display: none;
+}
+
+.padding-top-bottom {
+    padding: 2rem 0 !important;
+}
+
+.logo {
+    display: none;
+}
+
+.wrap-album {
+    display: none;
+}
+
+.wrap-album-res {
+    display: block;
+}
+.slogan {
+    display: none;
+}
+
+ul.slide_ul li {
+    display: none;
+}
+
+ul.slide_ul {
+    justify-content: center !important;
+    padding: 0;
+}
+
+.gg-dich {
+    margin: 0;
+}
+	.menu-res {
+    background: #fff;
+    border: 1px solid var(--color-hover);
+    border-left: none;
+    border-right: none;
+}
+
+.logo-heade-mb {
+    max-width: 70px;
+    padding: 5px 0;
+}
+	.fix_head .menu {
+    display: none !important;
+}
+	#hamburger {
+		display: block;
+	}
+	.menu-head {
+	width: 100%;
+	justify-content: center;
+	}
+.menu-res {
+    display: block;
+}
+	.cart-head {
+		padding: 5px;
+		font-size: 12px;
+	}
+	.header {
+		/* padding: 10px 0px; */
+	}
+	.flex-product-main {
+		display: block;
+	}
+	.flex-product-main .left-product {
+		position: fixed;
+		z-index: 999;
+		top: 0px;
+		left: 0px;
+		transform: translateX(-250px);
+		bottom: 0px;
+		overflow-x: hidden;
+		background: #fff;
+		box-shadow: 0px 0px 5px #000;
+		transition: all 0.5s;
+	}
+	.flex-product-main .left-product.show {
+		transform: translateX(0px);
+	}
+
+	.flex-product-main .right-product {
+		width: 100%;
+	}
+
+	.grid-product {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		gap: 20px;
+	}
+	.filter{display: block;}
+}
+@media (max-width: 1001px) {
+	.row.row-pro {
+    display: none;
+}
+
+.ft-map {
+    margin: auto;
+}
+.col-width{
+	width: calc(100% / 3);
+	padding: 0 4px;
+}
+
+.logo-ft {
+    margin-bottom: 10px;
+}
+
+.footer-news:nth-child(4) {
+    width: 100%;
+    margin: 0;
+    order: 1;
+}
+
+.ft-fanpage {
+    width: 230px;
+    margin: auto;
+}
+	li.mm-listitem {
+    font-size: 15px;
+    text-transform: capitalize;
+}
+
+
+.logogt {
+    max-width: 80px;
+    margin: auto;
+}
+
+.footer-news:nth-child(1) {
+    width: 100%;
+    margin: 20px 0;
+    order: 2;
+}
+
+.footer-news:nth-child(2) {
+    width: 100%;
+    margin: 20px 0;
+    order: 3;
+}
+
+.footer-news:nth-child(3) {
+    width: 100%;
+    margin: auto;
+    order: 4;
+}
+
+.footer-powered {
+    padding-bottom: 85px;
+}
+
+ul.footer-ul li {
+    width: 49% !important;
+}
+
+ul.footer-ul {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.footer-news:nth-child(1) .title-footer {
+    /* text-align: center; */
+}
+
+.footer-article2 {padding: 2rem 0 4rem;}
+}
+@media (max-width: 769px) {
+	.pic-tieuchi {
+    margin-left: -50px;
+}
+.prolist-content-right {
+    padding: 2rem 0 0;
+    width: 100%;
+}
+
+.d-product-list.list-product-hot {
+    width: 100%;
+    position: unset;
+}
+
+.prolist-content {
+    flex-wrap: wrap;
+}
+
+.d-title-product-list-cat.tab {
+    margin: 0 -10px 10px;
+}
+
+.name-prolist {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.tablinks {
+    margin: 0 5px 0;
+}
+
+.wrap-product_list .title-main h2 {
+    padding: 10px 20px;
+    font-size: 22px;
+}
+
+.nameppro-list-cat {
+    font-size: 18px;
+}
+.img-sukien {
+    padding: 0 5px;
+    margin-bottom: 10px;
+}
+
+a.name-sukien {
+    padding: 0 5px;
+    line-height: 1.5;
+    font-size: 15px;
+    min-height: 45px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.box-time {
+    padding: 8px 10px;
+}
+
+.content-tintuc h3 {
+    min-height: 60px;
+}
+
+a.name-tintuc {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.info-ft {
+    padding-left: 20px;
+    margin-left: 20px;
+}
+
+.footer-article2 .wrap-content {}
+
+footer.footer-w.pd-index {
+}
+	.title-pro h2 {
+    font-size: 25px;
+}
+.col-se {
+    padding: 0 5px;
+}
+
+.row-se {
+    margin: 0 -5px;
+}
+.title-pro {
+    height: 50px;
+}
+
+.product {
+    min-height: auto;
+}
+
+.product .price-product {}
+
+.intro-index {
+    flex-wrap: wrap;
+}
+
+.slick-tintuc {
+    width: 100%;
+    padding: 0;
+    margin-bottom: 1rem;
+    order: 1;
+}
+	
+.title-main p {
+    font-size: 15px;
+}
+
+a.name-service {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.img-service {
+    margin-bottom: 7px;
+}
+
+.title-main {
+    margin-bottom: 1rem;
+}
+
+.product {
+    margin-bottom: 10px;
+}
+
+.product .pic-product {
+    margin-bottom: 10px;
+}
+
+.product .name-product {
+    font-size: 15px;
+}
+
+.view-pro_index p {
+    font-size: 15px;
+}
+.row.row-fk .newsletter-input {
+    width: 100%;
+}
+
+.row.row-fk .newsletter-input:nth-child(1) {
+    padding-left: 10px;
+}
+
+.row.row-fk .newsletter-input:nth-child(2) {
+    padding-right: 7px;
+}
+
+.title-dangki {
+}
+
+.content-newsnb {
+    padding-left: 10px;
+}
+
+a.name-newsnb {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 5px;
+}
+
+.desc-newsnb {
+    margin-bottom: 5px;
+}
+
+.calendar-newsnb {
+    border-top: none;
+    padding-top: 0;
+}
+	.introduce-right {
+    padding: 0;
+    width: 100%;
+}
+
+.row-introduce {
+    flex-wrap: wrap;
+}
+
+.see-more {
+    text-align: center;
+}
+
+.title-main span, .title-main h1, .title-main h2 {
+    font-size: 30px;
+}
+
+.title-introduce h2 {
+    font-size: 33px;
+}
+
+.title-introduce p {
+    font-size: 20px;
+    text-align: center;
+}
+
+.title-introduce {
+    margin-bottom: 0;
+    text-align: center;
+    padding: 0;
+}
+
+.pic-introduce img {
+    width: 100%;
+}
+
+.list-hot {
+    justify-content: center;
+}
+
+.list-hot a {
+    font-size: 16px;
+}
+
+.fan-tiktok {
+    flex-wrap: wrap;
+}
+
+.fan-tiktok > div {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.w-dangki .wrap-content {
+    background: none;
+    padding: 0;
+}
+
+.title-dangki {
+    padding: 0;
+    background: no-repeat;
+}
+
+.title-dangki span {
+    font-size: 30px;
+    line-height: 1.4;
+}
+
+.title-dangki p {
+    font-size: 14px;
+    margin-top: 0;
+}
+
+.title-dangki {
+    margin-bottom: 0;
+}
+
+.box-dangki.d-flex {
+    flex-wrap: wrap;
+}
+
+.box-dangki {}
+
+.row.row-fk {
+    width: 100%;
+    padding-right: 0;
+    margin: 0;
+}
+
+.newsletter-input {
+    width: 98%;
+    padding-top: 0;
+    margin: auto;
+    margin-bottom: 10px;
+}
+
+.box-dangki {}
+
+.newsletter-button {
+    right: 0;
+    bottom: 0;
+}
+
+.view-album {
+    text-align: center;
+}
+.title-intro.title-intro-left {
+    justify-content: center;
+}
+
+.title-intro.title-intro-left span {
+    background: no-repeat;
+    color: #fff;
+}
+
+.content-intro.tintuc-index .intro-box {
+    padding: 0;
+}
+
+.title-intro.title-intro-right span {
+    width: 100%;
+    background: no-repeat;
+    color: #fff;
+}
+
+.content-intro.tintuc-index {
+    margin-top: 1rem;
+}
+
+.content-intro.ThiThu-index .intro-box {
+    padding-right: 0;
+}
+	.text-cart{display: none;}
+	.grid-pro-detail {
+		display: block;
+	}
+	.grid-pro-detail .left-pro-detail {
+		width: 100%;
+		padding: 0px;
+		border-right: none;
+	}
+	.slick_photo1 {
+		text-align: center;
+	}
+	.grid-pro-detail .right-pro-detail {
+		width: 100%;
+	}
+	.grid-product {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		gap: 10px;
+	}
+	h3.title-footer {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+	.pic-introduce a {
+    border-radius: 10px;
+}
+
+.pic-introduce {
+    padding: 0;
+}
+
+.title-introduce h2 {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.desc-introduce {
+    margin: 0;
+    line-height: 1.5;
+    font-size: 14px;
+}
+
+.w-nangluc {
+    min-height: 300px;
+}
+
+
+.img-service a {
+    border-radius: 10px;
+}
+
+.col-news {
+    padding: 0 5px 10px;
+}
+
+.row-news {
+    margin: 0 -5px;
+}
+
+.list-hott {
+    margin-bottom: 10px;
+}
+
+.col-20 {
+    padding: 0 5px;
+}
+
+
+.wrap-tintuc {
+    overflow: hidden;
+}
+.row-20 {
+    margin: 0 -5px;
+}
+h2.title-footer {
+    font-size: 24px;
+}
+}
+@media (max-width: 567px) {
+
+.video-outside img {
+    height: 250px !important;
+}
+
+.video-outside:before {
+    scale: 0.6;
+}
+.fan-tiktok > div {width: 100%;}
+.tiktok {
+    width: 80% !important;
+}
+.box-logo {/* padding: 5px 0; */}
+.fanpage {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+}
+
+
+.wrap-video {
+    padding-bottom: 0 !important;
+}
+
+.title-main span, .title-main h1, .title-main h2 {
+    font-size: 25px;
+}
+
+.title-main p {
+    font-size: 14px;
+}
+
+.row.row-fk .newsletter-input {
+    width: 100%;
+    padding: 0 0 10px;
+}
+
+.row.row-fk .newsletter-input:nth-child(3) {
+    padding-bottom: 10px;
+}
+
+.newsletter-input {
+    width: 100%;
+}
+
+.newsletter-button {
+    right: 0;
+    bottom: 0;
+}
+
+.newsletter-button input[type="button"] {
+    height: 40px;
+    font-size: 15px;
+}
+.title-footer p {
+    font-size: 18px;
+}
+
+.title-footer span {
+    font-size: 28px;
+    line-height: 1.5;
+}
+	.policy__list > li {
+		width: 100%;
+		padding-right: 0px !important;
+		border-bottom: 1px solid #f1f1f1 !important;
+	}
+
+	.title-introduce span {
+    font-size: 27px;
+}
+
+
+.list-hot a {
+    width: 45%;
+    font-size: 15px;
+    margin: 0 5px 10px;
+}
+
+.list-hot {
+    margin-bottom: 10px;
+}
+
+.w-fanpage .wrap-content {
+    overflow: hidden;
+}
+
+.title-dangki span {
+    font-size: 25px;
+}
+
+.dangki {
+    padding: 20px 10px;
+}
+
+.row.row-fk .newsletter-input {
+    padding: 0 !important;
+}
+
+
+.wrap-pro .product {
+    padding: 5px 10px;
+}
+
+.product .name-product {
+    font-size: 14px;
+}
+
+.title-product span {
+    font-size: 20px;
+}
+
+.title-pro {
+    height: 45px;
+}
+
+.info-pro {
+    margin-top: 0;
+}
+
+.title-index span {
+    font-size: 17px;
+}
+.slide-right {
+    display: none;
+}
+
+.slide-left {
+    width: 100%;
+}
+
+.tieuchi-item {
+    border-radius: 20px;
+    padding: 0 20px 20px;
+}
+
+.pic-tieuchi {
+    margin-bottom: 10px;
+    zoom: 0.7;
+}
+
+h3.name-tieuchi {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.box-tieuchi {
+}
+
+.product {
+    padding: 5px;
+}
+
+.time-le {
+    display: none;
+}
+
+.box-time {
+    padding: 5px 10px;
+    justify-content: center;
+}
+
+.img-sukien a {
+    border-radius: 10px;
+}
+
+.img-sukien {
+    margin-bottom: 5px;
+}
+.box-banner a {
+    border-radius: 10px;
+}
+
+a.name-tintuc {
+    font-size: 14px;
+}
+
+.info-ft {
+    padding: 0;
+    margin: 10px 0 0;
+    border: none;
+}
+
+.footer-news:nth-child(4) {
+    flex-wrap: wrap;
+}
+
+.logoft {
+    margin: auto;
+}
+
+.info-ft h2.title-footer {
+    font-size: 18px;
+    text-align: center;
+}
+a.name-sukien {
+    margin-bottom: 5px;
+}
+}
+@media (max-width: 369px) {
+}
