@@ -24,9 +24,9 @@ use NINA\Models\UserModel;
 use NINA\Models\LinkModel;
 use NINA\Models\ProductPropertiesModel;
 use Illuminate\Http\Request;
+use NINA\Core\Support\Facades\Auth;
 use NINA\Core\Support\Facades\DB;
 use IvoPetkov\HTML5DOMDocument;
-use Auth;
 
 class Func
 {

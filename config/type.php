@@ -9,12 +9,12 @@
  */
 
 return  [
-    'product' => require "type-products.php",
-    'news' => require "type-news.php",
-    'photo' =>  require "type-photo.php",
-    'newsletters' => require "type-newsletters.php",
-    'static' => require "type-static.php",
-    'tags' => require "type-tags.php",
+    'product' => require __DIR__ . "/type-products.php",
+    'news' => require __DIR__ . "/type-news.php",
+    'photo' =>  require __DIR__ . "/type-photo.php",
+    'newsletters' => require __DIR__ . "/type-newsletters.php",
+    'static' => require __DIR__ . "/type-static.php",
+    'tags' => require __DIR__ . "/type-tags.php",
     'seo' => [
         'page' => [
             'trang-chu' => 'Trang chủ',

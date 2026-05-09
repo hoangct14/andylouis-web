@@ -10,6 +10,9 @@
 
 const ROOT_PATH = __DIR__;
 include_once( __DIR__ . '/vendor/autoload.php' );
+if (!class_exists('Auth', false)) {
+    class_alias(\NINA\Core\Support\Facades\Auth::class, 'Auth');
+}
 $app = require __DIR__ . '/bootstrap/app.php';
 $response = $app->make(NINA\Core\App::class);
 $response->run();

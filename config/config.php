@@ -9,11 +9,11 @@
  */
 
 return [
-    'app' => require "app.php",
-    'auth' => require "auth.php",
-    'database' => require "database.php",
-    'filesystems' => require "filesystems.php",
-    'firewall' => require "firewall.php",
-    'type' => require "type.php",
-    'view' => require "view.php",
+    'app' => require __DIR__ . "/app.php",
+    'auth' => require __DIR__ . "/auth.php",
+    'database' => require __DIR__ . "/database.php",
+    'filesystems' => require __DIR__ . "/filesystems.php",
+    'firewall' => require __DIR__ . "/firewall.php",
+    'type' => require __DIR__ . "/type.php",
+    'view' => require __DIR__ . "/view.php",
 ];
