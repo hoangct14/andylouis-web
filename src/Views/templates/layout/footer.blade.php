@@ -56,14 +56,14 @@
                 <div class="info-ft">
                     <h2 class="title-footer">{{ $footer->namevi }}</h2>
                     <div class="info-footer">{!! Func::decodeHtmlChars($footer->contentvi ?? '') !!}</div>
-                    <p class="copyright   mb-0"> © Bản quyền thuộc về {{$setting['namevi']}}. Designed by Nina</p>
+                    <p class="copyright   mb-0"> © Bản quyền thuộc về {{$setting['namevi']}}.</p>
                 </div>
             </div>
         </div>
     </div>
     {{-- <div class="footer-powered">
         <div class="wrap-content d-flex flex-wrap justify-content-between">
-           
+
             <p class="thongketruycap mb-0">
                 <span>Đang online: {{ Statistic::getOnline() }}</span>
     | <span>Hôm qua: {{ Statistic::getTodayRecord() }}</span>|
